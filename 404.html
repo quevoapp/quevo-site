@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Not found | Quevo</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="/style.css">
+<style>.dlp{min-height:100svh;display:grid;place-items:center;text-align:center;padding:2rem}.dlp img{margin:0 auto 1.5rem;width:72px;height:72px;border-radius:18px}.dlp p{color:var(--gray);margin:1rem auto 1.8rem;max-width:30ch}.dlp .btn{display:inline-flex}</style>
+</head><body>
+<main class="dlp"><div>
+  <img src="/assets/logo.png" alt="Quevo">
+  <h1 style="font-size:clamp(2.4rem,9vw,4rem)" id="dlT">Page not found</h1>
+  <p id="dlP">That page does not exist.</p>
+  <a class="btn btn-lime" id="dlB" href="/" style="display:inline-flex">Back to quevoparty.com</a>
+</div></main>
+<script></script>
+<script>
+  /* When the app is released, this page sends visitors straight to the App Store. */
+  if (false) {
+    document.getElementById('dlT').textContent = 'Taking you to the App Store…';
+    document.getElementById('dlP').textContent = 'If nothing happens, tap the button.';
+    var b = document.getElementById('dlB'); b.href = QUEVO_CONFIG.appStoreUrl; b.textContent = 'Open the App Store';
+    location.replace(QUEVO_CONFIG.appStoreUrl);
+  }
+</script>
+</body></html>

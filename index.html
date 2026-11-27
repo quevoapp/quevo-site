@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Quevo | Your music. Your people. Your vibe.</title>
+<meta name="description" content="Quevo brings DJs, hosts and guests together. Guests request songs and vote on what plays next, and the DJ stays in control. Coming soon to the App Store.">
+<meta name="theme-color" content="#0D0D0F">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Quevo | Your music. Your people. Your vibe.">
+<meta property="og:description" content="Guests request songs and vote on what plays next. The DJ stays in control. Coming soon to the App Store.">
+<meta property="og:image" content="https://quevoparty.com/assets/og.png">
+<meta property="og:url" content="https://quevoparty.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-req" viewBox="0 0 24 24"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></symbol>
+    <symbol id="i-vote" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+    <symbol id="i-conn" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5M15.5 14.2c2.9-.4 5.5 1.3 5.5 4.3"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></symbol>
+    <symbol id="i-bpm" viewBox="0 0 24 24"><path d="M3 12h3l2-6 4 12 3-9 2 3h4"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="12" r="4"/><path d="M12 12h9M18 12v3M21 12v2"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24"><path d="M5 8h14M5 12h14M5 16h9"/><circle cx="19" cy="16" r="2"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="2.5"/></symbol>
+    <symbol id="i-qr" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3M21 14v.01M14 21h3M21 17v4"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m20 20-4-4"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav">
+  <div class="in nav-in">
+    <a class="brand" href="#top" aria-label="Quevo home"><img src="assets/logo.png" alt="" width="34" height="34">Quevo</a>
+    <nav class="links" aria-label="Main"><a href="#how">How It Works</a><a href="#guests">For Guests</a><a href="#djs">For DJs</a><a href="#hosts">For Hosts</a><a href="#faq">FAQ</a></nav>
+    <div class="nav-r">
+      <a class="btn btn-lime" href="#download">Get Quevo</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><svg class="ico" viewBox="0 0 24 24" style="stroke:#fff"><path id="menuPath" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Mobile"><a href="#how">How It Works</a><a href="#guests">For Guests</a><a href="#djs">For DJs</a><a href="#hosts">For Hosts</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="stage" id="stage" aria-label="Quevo">
+  <div class="in stick">
+    <div class="hl">
+      <span class="eyebrow kick">The crowd. The music. The connection.</span>
+      <h1 class="big"><span>Your music.</span><span class="o">Your people.</span><span class="l">Your vibe.</span></h1>
+      <p class="lead">Guests request songs and vote on what they want to hear. The DJ sees one organized queue and stays in control.</p>
+      <div class="cta"><a class="btn btn-lime" href="#download">Get Quevo</a><a class="btn btn-line" href="#how">See how it works</a></div>
+    </div>
+    <div class="scene" id="scene">
+      <div class="amb" aria-hidden="true"></div>
+      <div class="orbit"></div><div class="orbit b"></div>
+      <div class="float3d">
+        <div class="phone hero-phone" id="phone">
+          <div class="btns"><i></i><i></i><i></i><i></i></div>
+          <div class="bezel"><div class="screen" id="screen">
+            <div class="pane app on" role="img" aria-label="Quevo party screen with now playing, upcoming requests and votes (demo)"></div>
+            <div class="pane app" role="img" aria-label="Quevo song search with genre filters (demo)"></div>
+            <div class="pane app" role="img" aria-label="Quevo party with party code and guests (demo)"></div>
+            <div class="glare"></div><div class="sheen"></div>
+          </div></div>
+          <div class="shadow-floor"></div>
+        </div>
+      </div>
+      <div class="fl f1 off"><div class="cmp" id="hc1"></div></div>
+      <div class="fl f2 off"><div style="position:relative"><div class="cmp" id="hc2"></div><span class="plus">+1 vote</span></div></div>
+      <div class="fl f3 off"><div class="cmp" id="hc3"></div></div>
+      <div class="fl f4 off"><div class="cmp" id="hc4"></div></div>
+      <span class="demotag dt-hero">Interactive demo &middot; example songs</span>
+      <div class="chips" role="group" aria-label="Interactive demo screens">
+        <button type="button" class="chip on" data-chip="0" aria-pressed="true"><svg class="ico"><use href="#i-vote"/></svg>Vote</button>
+        <button type="button" class="chip" data-chip="1" aria-pressed="false"><svg class="ico"><use href="#i-req"/></svg>Request</button>
+        <button type="button" class="chip" data-chip="2" aria-pressed="false"><svg class="ico"><use href="#i-conn"/></svg>Connect</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="band charcoal intro" id="what">
+  <div class="in split">
+    <div class="rv">
+      <span class="eyebrow lime">What is Quevo</span>
+      <h2 style="margin:1.1rem 0 1.4rem">Music is better together.</h2>
+      <p class="sub" style="max-width:42ch">Quevo brings DJs, hosts, and their audiences together. Guests request and vote. The DJ stays in control. Quevo is a companion app, so it never plays music or connects to DJ gear.</p>
+    </div>
+    <div class="orb rv" style="--i:2" aria-hidden="true">
+      <div class="rg"><i></i><i></i><i></i></div>
+      <svg class="wave" viewBox="0 0 600 120" preserveAspectRatio="none"><path d="M0 60 Q 25 10 50 60 T 100 60 T 150 60 T 200 60 T 250 60 T 300 60 T 350 60 T 400 60 T 450 60 T 500 60 T 550 60 T 600 60" fill="none" stroke="#D5FF40" stroke-width="3"/><path d="M0 60 Q 25 100 50 60 T 100 60 T 150 60 T 200 60 T 250 60 T 300 60 T 350 60 T 400 60 T 450 60 T 500 60 T 550 60 T 600 60" fill="none" stroke="#694BB8" stroke-width="3"/></svg>
+      <div class="stk"><div class="fl o1"><div class="cmp" data-live="np" data-k="3"></div></div>
+      <div class="fl o2"><div class="cmp" data-live="req" data-k="5"></div></div>
+      <div class="fl o3"><div class="cmp" data-live="res" data-k="1"></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- STATEMENT -->
+<section class="band limeband statement" aria-label="Brand statement">
+  <div class="in">
+    <span class="eyebrow">Music meets community</span>
+    <h2 style="margin-top:1.2rem" class="rv">Connecting the crowd, one song at a time.</h2>
+    <div class="row"><span>Request</span><span>Vote</span><span>Connect</span></div>
+  </div>
+  <svg class="sw" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100 Q 50 20 100 100 T 200 100 T 300 100 T 400 100 T 500 100 T 600 100 T 700 100 T 800 100 T 900 100 T 1000 100 T 1100 100 T 1200 100" fill="none" stroke="#0D0D0F" stroke-width="3"/><path d="M0 100 Q 50 180 100 100 T 200 100 T 300 100 T 400 100 T 500 100 T 600 100 T 700 100 T 800 100 T 900 100 T 1000 100 T 1100 100 T 1200 100" fill="none" stroke="#694BB8" stroke-width="3"/></svg>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="band midnight how" id="how">
+  <div class="in split">
+    <div>
+      <span class="eyebrow lime">How it works</span>
+      <h2 style="margin-top:1.1rem" class="rv">Four steps. One better party.</h2>
+      <div class="stepsel" id="stepsel" role="tablist" aria-label="Steps">
+        <button class="stp on" role="tab" aria-selected="true" data-s="0" type="button"><span class="n">01</span><span><b>Host</b><span class="t">Name your party and get a party code to share.</span></span><span class="bar"><i></i></span></button>
+        <button class="stp" role="tab" aria-selected="false" data-s="1" type="button"><span class="n">02</span><span><b>Join</b><span class="t">Guests join from their phones with the code or by scanning the party QR code.</span></span><span class="bar"><i></i></span></button>
+        <button class="stp" role="tab" aria-selected="false" data-s="2" type="button"><span class="n">03</span><span><b>Request</b><span class="t">Search any song and add it to the queue.</span></span><span class="bar"><i></i></span></button>
+        <button class="stp" role="tab" aria-selected="false" data-s="3" type="button"><span class="n">04</span><span><b>Vote</b><span class="t">Vote on requests. The most-wanted songs rise in the queue.</span></span><span class="bar"><i></i></span></button>
+      </div>
+      <p class="info" id="stepInfo" aria-live="polite">Name your party and get a party code to share.</p>
+    </div>
+    <div class="how-scene">
+      <div class="phone how-phone" id="howPhone">
+        <div class="btns"><i></i><i></i><i></i><i></i></div>
+        <div class="bezel"><div class="screen" id="howScreen">
+          <img class="pane on" src="assets/host.webp" alt="Host a party screen" width="560" height="1218">
+          <img class="pane" src="assets/join.webp" alt="Join a party screen" width="560" height="1218" loading="lazy">
+          <div class="pane app" id="reqPane" role="img" aria-label="Demo: a guest searches for a song and requests it"></div>
+          <div class="pane app" id="votePane" role="img" aria-label="Demo: votes move a song up the queue"></div>
+          <div class="glare"></div><div class="sheen"></div>
+        </div></div>
+        <div class="shadow-floor"></div>
+      </div>
+      <span class="demotag dt-how">Simulated demo &middot; not a live party</span>
+    </div>
+  </div>
+</section>
+
+<!-- BENTO -->
+<section class="band midnight" style="padding-top:0" id="features">
+  <div class="in">
+    <span class="eyebrow lime">Features</span>
+    <h2 style="margin-top:1.1rem;max-width:14ch" class="rv">Everything the room needs.</h2>
+    <div class="bento">
+      <article class="bc p b1 rv"><h3>Song requests</h3><p>Search by song or artist and add it in one tap.</p>
+        <div class="bart cw"><div class="cmp sbar" data-live="sbar" data-k="0"></div><div class="cmp" data-live="res" data-k="0"></div><div class="cmp" data-live="res" data-k="3"></div><div class="cmp lay" data-live="res" data-k="6"></div></div>
+      </article>
+      <article class="bc l b2 rv" style="--i:1"><h3>Crowd voting</h3><p>One tap moves a song up.</p>
+        <div class="bart cw vrow"><div class="cmp" data-live="req" data-k="5"></div><div class="cmp" data-live="vbtn" data-k="3"></div></div>
+      </article>
+      <article class="bc c b3 rv" style="--i:2"><h3>Current song tracking</h3><p>Everyone sees what is playing, as tracked by the DJ.</p>
+        <div class="bart cw"><div class="cmp" data-live="np" data-k="1"></div></div>
+      </article>
+      <article class="bc c b4 rv" style="--i:1"><h3>Event participation</h3><p>Guests join with a party code and become part of the night.</p>
+        <div class="bart cw"><div class="cmp" data-live="pcard" data-k="0"></div></div>
+      </article>
+      <article class="bc p b5 rv" style="--i:2"><h3>Organized DJ requests</h3><p>Every request in one list, with votes, BPM and key.</p>
+        <div class="bart cw"><div class="cmp" data-live="djrow" data-k="2"></div><div class="cmp lay" data-live="djrow" data-k="4"></div></div>
+      </article>
+      <article class="bc l b6 rv" style="--i:3"><h3>Crowd preferences</h3><p>See which genres the room is leaning toward.</p>
+        <div class="bart cw"><div class="cmp gb" data-live="genbars" data-k="0"></div></div>
+      </article>
+    </div>
+    <p class="fine">Example songs shown for illustration. Artwork is original and abstract. BPM, key and vote counts are illustrative.</p>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<section class="marq" aria-label="Built for the crowd. Designed for DJs.">
+  <div class="mtrack">
+    <span>Built for the crowd.</span><span class="l">Designed for DJs.</span><i></i><span>Built for the crowd.</span><span class="l">Designed for DJs.</span><i></i>
+    <span aria-hidden="true">Built for the crowd.</span><span class="l" aria-hidden="true">Designed for DJs.</span><i></i><span aria-hidden="true">Built for the crowd.</span><span class="l" aria-hidden="true">Designed for DJs.</span><i></i>
+  </div>
+</section>
+
+<!-- LESS INTERRUPTING -->
+<section class="dance" aria-label="Less interrupting. More dancing.">
+  <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="eq" aria-hidden="true"><b style="--h:30;--k:0"></b><b style="--h:55;--k:1"></b><b style="--h:80;--k:2"></b><b style="--h:45;--k:3"></b><b style="--h:95;--k:4"></b><b style="--h:60;--k:5"></b><b style="--h:35;--k:6"></b><b style="--h:75;--k:7"></b><b style="--h:50;--k:8"></b><b style="--h:90;--k:9"></b><b style="--h:40;--k:10"></b><b style="--h:65;--k:11"></b><b style="--h:85;--k:12"></b><b style="--h:45;--k:13"></b><b style="--h:70;--k:14"></b><b style="--h:30;--k:15"></b><b style="--h:60;--k:16"></b><b style="--h:95;--k:17"></b><b style="--h:50;--k:18"></b><b style="--h:35;--k:19"></b><b style="--h:80;--k:20"></b><b style="--h:55;--k:21"></b><b style="--h:70;--k:22"></b><b style="--h:40;--k:23"></b></div>
+  <div class="in"><h2 class="rv">Less interrupting.<br><span class="lime">More dancing.</span></h2></div>
+  <div class="fl dn1"><div class="cmp" data-live="req" data-k="4"></div></div>
+  <div class="fl dn2"><div style="position:relative"><div class="cmp" data-live="res" data-k="2"></div><span class="plus">+1 vote</span></div></div>
+</section>
+
+<!-- GUESTS -->
+<section class="band purple guests" id="guests">
+  <div class="in split">
+    <div>
+      <span class="eyebrow" style="color:var(--lime)">For guests</span>
+      <h2 style="margin-top:1.1rem" class="rv">Your favorite songs. Your say.</h2>
+      <ul class="ben">
+        <li><svg class="ico"><use href="#i-req"/></svg>Request your favorites</li>
+        <li><svg class="ico"><use href="#i-vote"/></svg>Vote for what you want to hear</li>
+        <li><svg class="ico"><use href="#i-play"/></svg>See what's playing</li>
+        <li><svg class="ico"><use href="#i-conn"/></svg>Be part of the vibe</li>
+      </ul>
+    </div>
+    <div class="g-scene">
+      <div class="g-ring" aria-hidden="true"><i></i><i></i></div>
+      <div class="phone g-phone" id="gPhone"><div class="btns"><i></i><i></i><i></i><i></i></div><div class="bezel"><div class="screen"><div class="pane app on" data-live="queue" data-k="2" role="img" aria-label="Quevo guest queue (demo)"></div><div class="glare"></div><div class="sheen"></div></div></div><div class="shadow-floor"></div></div>
+      <div class="fl g1"><div class="cmp" data-live="res" data-k="5"></div></div>
+      <div class="fl g2"><div class="cmp" data-live="req" data-k="6"></div></div>
+      <div class="fl g3"><div class="cmp" data-live="res" data-k="7"></div></div>
+      <div class="fl g4"><div class="cmp" data-live="vbtn" data-k="4"></div></div>
+      <span class="demotag dt-g">Demo content &middot; example songs</span>
+    </div>
+  </div>
+</section>
+
+<!-- DJS -->
+<section class="band charcoal djs" id="djs">
+  <div class="in">
+    <span class="eyebrow lime">For DJs</span>
+    <h2 style="margin-top:1.1rem" class="rv">Your set. Their requests. One queue.</h2>
+    <div class="laptop-wrap">
+      <div class="laptop" id="lapBtn" role="button" tabindex="0" aria-label="Enlarge the DJ dashboard demo"><span class="zhint">Tap to enlarge</span><div class="lscr" role="img" aria-label="Quevo DJ dashboard with requests, votes, BPM and key (demo)"><div class="dashc" data-live="dash" data-k="1"></div></div></div>
+      <div class="laptop-base"></div>
+      <div class="fl j1"><div class="cmp" data-live="djnow" data-k="5"></div></div>
+      <div class="fl j2"><div class="cmp" data-live="djrow" data-k="0"></div></div>
+      <div class="fl j3"><div class="cmp" data-live="trend" data-k="3"></div></div>
+      <span class="demotag dt-dj">Demo content &middot; example songs</span>
+    </div>
+    <div class="tags"><span><svg class="ico"><use href="#i-req"/></svg>Organized requests</span><span><svg class="ico"><use href="#i-vote"/></svg>Crowd voting</span><span><svg class="ico"><use href="#i-bpm"/></svg>BPM</span><span><svg class="ico"><use href="#i-key"/></svg>Musical key</span><span><svg class="ico"><use href="#i-hand"/></svg>Queue management</span><span><svg class="ico"><use href="#i-play"/></svg>Current song tracking</span><span><svg class="ico"><use href="#i-eye"/></svg>Crowd preferences</span></div>
+    <div class="control"><p>Quevo works alongside your existing DJ equipment. You always remain in control of the music, and Quevo is not connected to DJ playback.</p><button class="btn btn-lime" type="button" data-open-form>Become a Founding DJ</button></div>
+  </div>
+</section>
+
+<!-- HOSTS -->
+<section class="band midnight hosts" id="hosts">
+  <div class="in hgrid">
+    <div>
+      <span class="eyebrow lime">For hosts</span>
+      <h2 style="margin:1.1rem 0 1.2rem" class="rv">Make every event more interactive.</h2>
+      <p class="sub">Create a party in about thirty seconds, then share the party code so guests can join and start requesting.</p>
+      <div class="pdemo" id="pdemo" aria-label="Demo: a host creates and shares a party">
+        <div class="lbl"><span>Host a party</span><span class="demotag mini">Demo</span></div>
+        <div class="nm" id="pdName" aria-hidden="true">&nbsp;</div>
+        <div class="go" id="pdGo" aria-hidden="true">Create party</div>
+        <div class="codes" id="pdCodes" aria-hidden="true"><b>D</b><b>E</b><b>M</b><b>O</b><b>7</b></div>
+        <div class="shr"><span class="shbtn" id="pdShare" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M12 15V4M8 8l4-4 4 4"/><path d="M5 12v7h14v-7"/></svg></span><span class="gtxt"><b id="pdN">0</b> guests joined</span><span class="avs" id="pdAv" aria-hidden="true"></span></div>
+      </div>
+    </div>
+    <div class="tabwrap">
+      <div class="tablet" id="tablet"><div class="tin"><img src="assets/tablet.webp" alt="Quevo host screen on a tablet" loading="lazy" width="1200" height="900"><div class="glare"></div></div></div>
+      <div class="phone hphone" id="hPhone"><div class="btns"><i></i><i></i><i></i><i></i></div><div class="bezel"><div class="screen"><div class="pane app on" data-live="queue" data-k="6" role="img" aria-label="Guest view of a Quevo party (demo)"></div><div class="glare"></div><div class="sheen"></div></div></div><div class="shadow-floor"></div></div>
+      <div class="fl h1"><div class="cmp" data-live="req" data-k="1"></div></div>
+      <div class="fl h2"><div class="cmp" data-live="pcard" data-k="2"></div></div>
+    </div>
+  </div>
+  <div class="in evrow-wrap" style="padding-top:0">
+    <div class="evrow">
+      <div class="ev e1 rv"><svg class="ico"><use href="#i-conn"/></svg><span>College events</span></div>
+      <div class="ev e4 rv" style="--i:1"><svg class="ico"><use href="#i-play"/></svg><span>House parties</span></div>
+      <div class="ev e2 rv" style="--i:2"><svg class="ico"><use href="#i-req"/></svg><span>Birthdays</span></div>
+      <div class="ev e3 rv" style="--i:3"><svg class="ico"><use href="#i-vote"/></svg><span>Weddings</span></div>
+      <div class="ev e5 rv" style="--i:4"><svg class="ico"><use href="#i-key"/></svg><span>Lounges</span></div>
+      <div class="ev e6 rv" style="--i:5"><svg class="ico"><use href="#i-list"/></svg><span>Private events</span></div>
+      <div class="ev e7 rv" style="--i:6"><svg class="ico"><use href="#i-eye"/></svg><span>Community events</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- DOWNLOAD -->
+<section class="band limeband dl" id="download">
+  <div class="in split">
+    <div>
+      <img class="logo" src="assets/logo.png" alt="Quevo logo" width="130" height="130">
+      <h2 class="rv">Ready to change the vibe?</h2>
+      <p class="s">Bring your people together through music.</p>
+      <div id="dlSoon" class="soon"><svg class="ico"><use href="#i-play"/></svg>Coming soon to the App Store.</div>
+      <div id="dlLiveWrap" class="dlive" hidden>
+        <a id="dlLive" class="btn btn-dark" href="#" target="_blank" rel="noopener">Download on the App Store</a>
+        <div id="dlQr" class="dlqr" hidden><div id="dlQrSvg" role="img" aria-label="QR code that opens the Quevo download page"></div><span>Scan to download Quevo</span></div>
+      </div>
+    </div>
+    <div class="float3d"><div class="phone dl-phone"><div class="btns"><i></i><i></i><i></i><i></i></div><div class="bezel"><div class="screen"><img class="pane on" src="assets/welcome.webp" alt="Quevo welcome screen" width="560" height="1218" loading="lazy"><div class="glare"></div><div class="sheen"></div></div></div><div class="shadow-floor"></div></div></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="band midnight" id="faq">
+  <div class="in">
+    <span class="eyebrow lime">FAQ</span><h2 style="margin:1.1rem 0 2rem">Good questions.</h2>
+    <details><summary>What is Quevo?</summary><p>Quevo is a companion app for DJs and party hosts. Guests join a party, request songs, and vote, and the DJ sees a ranked queue.</p></details>
+    <details><summary>How do I join a party?</summary><p>Open Quevo, tap Join a Party, enter your name, then scan the party QR code or type the five-character party code.</p></details>
+    <details><summary>What is the difference between a download QR code and a party QR code?</summary><p>A download QR code opens the official Quevo download page. A party QR code belongs to one event and lets guests join that party from inside the app.</p></details>
+    <details><summary>Do I need DJ equipment to host a party?</summary><p>No. Hosting only needs the app. If you are playing music, you play it from whatever you already use.</p></details>
+    <details><summary>Does Quevo play music?</summary><p>No. Quevo does not play or stream music. It organizes requests and votes.</p></details>
+    <details><summary>Does Quevo connect directly to DJ software?</summary><p>No. Quevo works alongside your existing setup and is not connected to DJ playback.</p></details>
+    <details><summary>Can guests vote for songs?</summary><p>Yes. Guests can vote on requested songs so the DJ can see what the room wants.</p></details>
+    <details><summary>Does the DJ have to play every requested song?</summary><p>No. The DJ always stays in control and can reorder, skip, or remove requests.</p></details>
+    <details><summary>Are the songs on this site real?</summary><p>The song titles and artists are popular examples used to show how Quevo works. The artwork is original and abstract, and the BPM, key, votes and guest counts are illustrative. Quevo is not affiliated with or endorsed by any of these artists, and the site is not a live event.</p></details>
+    <details><summary>How can I contact Quevo?</summary><p>Email <span class="sel">support@quevoparty.com</span> or visit the support page linked in the footer.</p></details>
+    <details><summary>How can DJs partner with Quevo?</summary><p>Select Become a Founding DJ in the For DJs section and tell us about your events.</p></details>
+    <div class="contact" id="contact">
+      <div><h3 style="font-size:1.8rem">Say hello.</h3><p class="sub" style="margin-top:.5rem">Questions, feedback, or partnership ideas.</p></div>
+      <div class="row"><span class="mail sel" id="mailTxt">support@quevoparty.com</span><button class="btn btn-line" type="button" id="mailCopy">Copy email</button><a class="btn btn-line" href="https://quevoapp.github.io/quevo-legal/support.html" target="_blank" rel="noopener">Support page</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+
+<footer>
+  <div class="in foot">
+    <div><a class="brand" href="#top" style="margin-bottom:.8rem"><img src="assets/logo.png" alt="" width="34" height="34">Quevo</a><p>Your music. Your people. Your vibe.</p><p style="margin-top:.6rem">Contact: <span class="sel">support@quevoparty.com</span></p></div>
+    <nav aria-label="Footer"><a href="https://quevoapp.github.io/quevo-legal/support.html" target="_blank" rel="noopener">Support</a><a href="https://quevoapp.github.io/quevo-legal/" target="_blank" rel="noopener">Privacy Policy</a><a href="#download">Get Quevo</a></nav>
+    <p class="small" style="width:100%;max-width:70ch">Song titles and artists are popular examples shown for illustration only. Artwork is original and abstract; BPM, key, votes and guest counts are illustrative. Quevo is not affiliated with or endorsed by any artist, and does not play or stream music.</p>
+    <p style="width:100%">&copy; 2026 Quevo. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Founding DJ form (modal) -->
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="mbox">
+    <button class="x" type="button" id="mClose" aria-label="Close">&times;</button>
+    <h3 id="mTitle">Become a Founding DJ</h3>
+    <p class="small">Tell us about you and your events. This page does not send forms yet: you get a message to copy and email.</p>
+    <form class="interest" id="djForm" novalidate>
+      <div class="fgrid">
+        <div class="fg"><label for="f-name">Name</label><input id="f-name" required autocomplete="name"></div>
+        <div class="fg"><label for="f-stage">DJ or stage name</label><input id="f-stage"></div>
+        <div class="fg"><label for="f-email">Email</label><input id="f-email" type="email" required autocomplete="email"></div>
+        <div class="fg"><label for="f-link">Instagram or website</label><input id="f-link"></div>
+        <div class="fg"><label for="f-loc">Location</label><input id="f-loc" autocomplete="address-level2"></div>
+        <div class="fg"><label for="f-events">Types of events</label><input id="f-events" placeholder="Clubs, weddings, campus events"></div>
+      </div>
+      <div class="fg"><label for="f-int">Interest in testing or partnering</label><select id="f-int"><option>Test Quevo at my events</option><option>Partner with Quevo</option><option>Both</option><option>Just keep me updated</option></select></div>
+      <div class="fg"><label for="f-msg">Anything else?</label><textarea id="f-msg"></textarea></div>
+      <div><button class="btn btn-lime" type="submit">Prepare my message</button></div>
+      <div class="out" id="djOut" role="status"></div>
+      <div id="djCopy" hidden><p class="small">Copy the message above and email it to <span class="sel">support@quevoparty.com</span>.</p><p style="margin-top:.8rem"><button class="btn btn-line" type="button" id="copyBtn">Copy message</button></p></div>
+    </form>
+  </div>
+</div>
+
+<div class="zoom" id="zoom" hidden role="dialog" aria-modal="true" aria-label="DJ dashboard demo, enlarged"><button class="zx" type="button" id="zClose" aria-label="Close">&times;</button><div class="zin" id="zoomBody"></div></div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
